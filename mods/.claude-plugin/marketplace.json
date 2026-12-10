@@ -1,0 +1,9 @@
+{
+  "name": "mods",
+  "owner": { "name": "local" },
+  "plugins": [
+    { "name": "relay", "source": "./relay", "description": "Pass messages and work handoffs between open Claude Code sessions" },
+    { "name": "dashboard", "source": "./dashboard", "description": "Live agent dashboard pane with notes kept across sessions" },
+    { "name": "thrifty", "source": "./thrifty", "description": "Route simple subagent requests to Haiku" }
+  ]
+}

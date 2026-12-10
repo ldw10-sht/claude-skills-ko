@@ -1,0 +1,6 @@
+{
+  "name": "dashboard",
+  "version": "0.1.0",
+  "description": "Live agent dashboard pane: context, tokens, running tools, recent files, and notes kept across sessions",
+  "types": "./types/index.d.ts"
+}
